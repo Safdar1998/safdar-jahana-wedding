@@ -28,3 +28,5 @@ The date is set to 20 December 2026. The countdown and Google Calendar link use 
 - No build step or framework is required.
 - Google Fonts require an internet connection; the site still works with fallback fonts if unavailable.
 - The Maps link currently searches for the venue name. Replace it with a precise Google Maps share link once verified.
+
+The opening cover includes the custom couple caricature at `assets/safdar-jahana-caricature.png`. Upload the entire `assets` folder along with the HTML, CSS and JavaScript files.
